@@ -2,7 +2,6 @@
   "versionCode": 3,
   "versionName": "0.3",
   "size": 378547,
-  "sha256": "e5a0fd1cc5ec6772d1f7de7d778d835fba88d5d31e8687b43b9d138199a51531",
   "notes": "首页扩充八大板块、横幅可手滑、「我的」页清理、音乐线预置竞速、QQ/酷我直搜、源全预置不可导入、大陆镜像下载、分享二维码、开屏新版、性能优化。",
   "notice": {
     "id": "2026-12-25-v03",
@@ -11,19 +10,12 @@
       "更新慢、播放卡、播放失败请点「换源」"
     ]
   },
-  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.3.apk",
+  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM影音-v0.3.apk",
   "mirrors": [
-    "https://gh-proxy.com/raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.3.apk",
-    "https://cdn.jsdelivr.net/gh/gdgeges/txm-yingyin-updates@main/TXM-yingyin-v0.3.apk",
-    "https://fastly.jsdelivr.net/gh/gdgeges/txm-yingyin-updates@main/TXM-yingyin-v0.3.apk",
-    "https://gcore.jsdelivr.net/gh/gdgeges/txm-yingyin-updates@main/TXM-yingyin-v0.3.apk",
-    "https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.3.apk"
-  ],
-  "fixedApkMirrors": [
-    "https://gh-proxy.com/raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin.apk",
-    "https://cdn.jsdelivr.net/gh/gdgeges/txm-yingyin-updates@main/TXM-yingyin.apk",
-    "https://fastly.jsdelivr.net/gh/gdgeges/txm-yingyin-updates@main/TXM-yingyin.apk",
-    "https://gcore.jsdelivr.net/gh/gdgeges/txm-yingyin-updates@main/TXM-yingyin.apk",
-    "https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin.apk"
+    "https://gh-proxy.com/raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM影音-v0.3.apk",
+    "https://cdn.jsdelivr.net/gh/gdgeges/txm-yingyin-updates@main/TXM影音-v0.3.apk",
+    "https://fastly.jsdelivr.net/gh/gdgeges/txm-yingyin-updates@main/TXM影音-v0.3.apk",
+    "https://gcore.jsdelivr.net/gh/gdgeges/txm-yingyin-updates@main/TXM影音-v0.3.apk",
+    "https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM影音-v0.3.apk"
   ]
 }
