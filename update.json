@@ -1,11 +1,11 @@
 {
- "versionCode": 9,
- "versionName": "0.9",
- "size": 8604195,
+ "versionCode": 10,
+ "versionName": "0.10",
+ "size": 8817187,
  "apkUrl": "https://cdn.jsdelivr.net/gh/gdgeges/txm-yingyin-updates@main/TXM-yingyin.apk",
  "mirrors": [
   "https://cdn.jsdelivr.net/gh/gdgeges/txm-yingyin-updates@main/TXM-yingyin.apk",
   "https://gh-proxy.com/raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin.apk"
  ],
- "notes": "v0.9:音乐完整版线优先,恋人等歌播不了修复;30秒试听仍不播"
+ "notes": "v0.10:歌词多源补齐青花瓷等逐字歌词;完整原唱不播试听"
 }
