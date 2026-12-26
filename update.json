@@ -1,7 +1,7 @@
 {
- "versionCode": 6,
- "versionName": "0.6",
- "size": 3881507,
+ "versionCode": 7,
+ "versionName": "0.7",
+ "size": 3885603,
  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin.apk",
  "mirrors": [
   "https://gh-proxy.com/raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin.apk",
@@ -10,5 +10,5 @@
   "https://gcore.jsdelivr.net/gh/gdgeges/txm-yingyin-updates@main/TXM-yingyin.apk",
   "https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin.apk"
  ],
- "notes": "v0.6:分类页不闪了,去掉更新中提示;海报封面提前准备,打开更快出真图;播放黑屏自动恢复续播,播不出页内说明;投屏悬浮窗各只留一个,离开软件自动小窗;删掉没用的按钮;设置深色模式;锁屏/状态栏歌词/通知栏分开开关;我的页总听时总看时,历史累计时长;音乐库只收完整版,音乐页秒开;直播主流台能出画面;分享入口暂时隐藏;提示只说正在准备/换一首试试"
+ "notes": "v0.7:锁屏音乐卡、状态栏歌词、通知栏控制三处分开修好,暂停键不再空白;歌曲下载多条线路轮流下只收完整版,下完断网也能听;关于页更新到本版"
 }
