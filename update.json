@@ -1,11 +1,42 @@
 {
- "versionCode": 10,
- "versionName": "0.10",
- "size": 8817187,
- "apkUrl": "https://cdn.jsdelivr.net/gh/gdgeges/txm-yingyin-updates@main/TXM-yingyin.apk",
+ "versionCode": 11,
+ "versionName": "0.11",
+ "size": 8821283,
+ "sha256": "4861b243f5304371b62f6c61de0e68dadb3a684533c179c281a5eee0fdee72f5",
+ "apkUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.11.apk",
  "mirrors": [
-  "https://cdn.jsdelivr.net/gh/gdgeges/txm-yingyin-updates@main/TXM-yingyin.apk",
-  "https://gh-proxy.com/raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin.apk"
+  "https://gh-proxy.org/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.11.apk",
+  "https://ghproxy.io/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.11.apk",
+  "https://ghproxy.com/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.11.apk",
+  "https://gh-proxy.com/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.11.apk",
+  "https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.11.apk"
  ],
- "notes": "v0.10:歌词多源补齐青花瓷等逐字歌词;完整原唱不播试听"
+ "parts": [
+  {
+   "name": "TXM-yingyin-v0.11.apk.part00",
+   "size": 2097152,
+   "sha256": "4bdf673d61ddfe77600dce03d4c89577043b9c9ad37c7f8b58735da5084fc056"
+  },
+  {
+   "name": "TXM-yingyin-v0.11.apk.part01",
+   "size": 2097152,
+   "sha256": "228c45200817562fab181bacc13a2c22c8d98c34adbb8eb62c6a609403db2c17"
+  },
+  {
+   "name": "TXM-yingyin-v0.11.apk.part02",
+   "size": 2097152,
+   "sha256": "b9483f0b251bf6bf73043daab7f5471a076ea3c87af244cb7770728b264f8081"
+  },
+  {
+   "name": "TXM-yingyin-v0.11.apk.part03",
+   "size": 2097152,
+   "sha256": "e92b78ee549f5e7e946196f40004cdb268c9329da3773e68e7ce0d8efafb6a1a"
+  },
+  {
+   "name": "TXM-yingyin-v0.11.apk.part04",
+   "size": 432675,
+   "sha256": "7a817f2b373d74e05a7445e0d46ea30986bd177e38b0ae7a8ab647f429bdcc82"
+  }
+ ],
+ "notes": "v0.11:更新照国之柱石同款分片下载+大小哈希双核,坏包自动清理重下不再解析出错;歌词多源补齐"
 }
