@@ -1,40 +1,40 @@
 {
- "versionCode": 11,
- "versionName": "0.11",
- "size": 8821283,
- "sha256": "4861b243f5304371b62f6c61de0e68dadb3a684533c179c281a5eee0fdee72f5",
- "apkUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.11.apk",
+ "versionCode": 14,
+ "versionName": "0.14",
+ "size": 8993315,
+ "sha256": "d60473b192a40f4a2681d9169e6c193e45c9a56241dd7898df8c7e15055b8f00",
+ "apkUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.14.apk",
  "mirrors": [
-  "https://gh-proxy.org/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.11.apk",
-  "https://gh-proxy.com/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.11.apk",
-  "https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.11.apk"
+  "https://gh-proxy.org/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.14.apk",
+  "https://gh-proxy.com/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.14.apk",
+  "https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.14.apk"
  ],
  "parts": [
   {
-   "name": "TXM-yingyin-v0.11.apk.part00",
+   "name": "TXM-yingyin-v0.14.apk.part00",
    "size": 2097152,
-   "sha256": "4bdf673d61ddfe77600dce03d4c89577043b9c9ad37c7f8b58735da5084fc056"
+   "sha256": "41a9e6c113654dce46809e06ae6f4eb6231c7c83454be805ef87df1a6a97aaf3"
   },
   {
-   "name": "TXM-yingyin-v0.11.apk.part01",
+   "name": "TXM-yingyin-v0.14.apk.part01",
    "size": 2097152,
-   "sha256": "228c45200817562fab181bacc13a2c22c8d98c34adbb8eb62c6a609403db2c17"
+   "sha256": "67e3e393c55a7bbfface1f6f5337c893a1a976a6a2c189158257249b7711962b"
   },
   {
-   "name": "TXM-yingyin-v0.11.apk.part02",
+   "name": "TXM-yingyin-v0.14.apk.part02",
    "size": 2097152,
-   "sha256": "b9483f0b251bf6bf73043daab7f5471a076ea3c87af244cb7770728b264f8081"
+   "sha256": "57c2aa83222e97c3f13b69f2853aa1a0263dbf255dd9d1f9b2f78441cf4ffc22"
   },
   {
-   "name": "TXM-yingyin-v0.11.apk.part03",
+   "name": "TXM-yingyin-v0.14.apk.part03",
    "size": 2097152,
-   "sha256": "e92b78ee549f5e7e946196f40004cdb268c9329da3773e68e7ce0d8efafb6a1a"
+   "sha256": "400a741226b782833cc0d4c84b9864ccc4c2f28787d28b406a20160602560336"
   },
   {
-   "name": "TXM-yingyin-v0.11.apk.part04",
-   "size": 432675,
-   "sha256": "7a817f2b373d74e05a7445e0d46ea30986bd177e38b0ae7a8ab647f429bdcc82"
+   "name": "TXM-yingyin-v0.14.apk.part04",
+   "size": 604707,
+   "sha256": "857578351c2381a1a81eb419fe751a819697101774a9fbf6eda12c3e71420f32"
   }
  ],
- "notes": "v0.11:更新照国之柱石同款分片下载+大小哈希双核,坏包自动清理重下不再解析出错;歌词多源补齐"
+ "notes": "v0.14:点歌更快更稳好线优先错峰竞速+解析缓存+下一首预解析;播放模式键顺序单曲随机轮换;锁屏媒体卡修复"
 }
