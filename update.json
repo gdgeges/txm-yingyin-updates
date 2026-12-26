@@ -1,7 +1,7 @@
 {
- "versionCode": 5,
- "versionName": "0.5",
- "size": 3807258,
+ "versionCode": 6,
+ "versionName": "0.6",
+ "size": 3881507,
  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin.apk",
  "mirrors": [
   "https://gh-proxy.com/raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin.apk",
@@ -10,5 +10,5 @@
   "https://gcore.jsdelivr.net/gh/gdgeges/txm-yingyin-updates@main/TXM-yingyin.apk",
   "https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin.apk"
  ],
- "notes": "v0.5:片库2.6万条打开秒搜、每天四次自动更新;海报真图优先加载、失败彩色片名封面;音乐播放页唱片转动+封面渐变+波形随节奏跳;歌词心象舞台逐字弹出、六版背景、滑选句、底部两层布局;状态栏歌词与锁屏控制;迷你条毛玻璃进度音浪;六套配色方案;我的页图标统一;视频悬浮窗与系统小窗、不息屏;播放队列循环倍速分享卡;歌单换封面、选集倒序只看未看;排行榜中国/全球;整集下载断网看;备份恢复"
+ "notes": "v0.6:分类页不闪了,去掉更新中提示;海报封面提前准备,打开更快出真图;播放黑屏自动恢复续播,播不出页内说明;投屏悬浮窗各只留一个,离开软件自动小窗;删掉没用的按钮;设置深色模式;锁屏/状态栏歌词/通知栏分开开关;我的页总听时总看时,历史累计时长;音乐库只收完整版,音乐页秒开;直播主流台能出画面;分享入口暂时隐藏;提示只说正在准备/换一首试试"
 }
