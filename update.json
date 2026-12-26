@@ -1,11 +1,11 @@
 {
- "versionCode": 8,
- "versionName": "0.8",
- "size": 8575523,
+ "versionCode": 9,
+ "versionName": "0.9",
+ "size": 8604195,
  "apkUrl": "https://cdn.jsdelivr.net/gh/gdgeges/txm-yingyin-updates@main/TXM-yingyin.apk",
  "mirrors": [
   "https://cdn.jsdelivr.net/gh/gdgeges/txm-yingyin-updates@main/TXM-yingyin.apk",
   "https://gh-proxy.com/raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin.apk"
  ],
- "notes": "v0.8:30秒试听彻底不播只播完整原唱;片库61226条音乐库7160首大扩容;豆瓣评分和豆瓣榜;详情换源不再无限转;源精简打开更快;分享APP暂时禁用"
+ "notes": "v0.9:音乐完整版线优先,恋人等歌播不了修复;30秒试听仍不播"
 }
