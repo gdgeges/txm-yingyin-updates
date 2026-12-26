@@ -1,7 +1,7 @@
 {
- "versionCode": 7,
- "versionName": "0.7",
- "size": 3885603,
+ "versionCode": 8,
+ "versionName": "0.8",
+ "size": 8575523,
  "apkUrl": "https://gh-proxy.com/raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin.apk",
  "mirrors": [
   "https://gh-proxy.com/raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin.apk",
@@ -10,5 +10,5 @@
   "https://gcore.jsdelivr.net/gh/gdgeges/txm-yingyin-updates@main/TXM-yingyin.apk",
   "https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin.apk"
  ],
- "notes": "v0.7:锁屏音乐卡、状态栏歌词、通知栏控制三处分开修好,暂停键不再空白;歌曲下载多条线路轮流下只收完整版,下完断网也能听;关于页更新到本版"
+ "notes": "v0.8:30秒试听彻底不播只播完整原唱;片库61226条音乐库7160首大扩容;豆瓣评分和豆瓣榜;详情换源不再无限转;源精简打开更快;分享APP暂时禁用"
 }
