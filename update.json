@@ -1,40 +1,40 @@
 {
- "versionCode": 17,
- "versionName": "0.17",
+ "versionCode": 18,
+ "versionName": "0.18",
  "size": 8997411,
- "sha256": "89d85c2e7e1ac3da0a0d09222614d2fe80ffcfc43ff7a5b368ae707bee3272eb",
- "apkUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.17.apk",
+ "sha256": "5de89bc3fe54fbc5d5e585da8d8b8cd870d76a20c1aa8378d8a315acb213d787",
+ "apkUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.18.apk",
  "mirrors": [
-  "https://gh-proxy.org/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.17.apk",
-  "https://gh-proxy.com/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.17.apk",
-  "https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.17.apk"
+  "https://gh-proxy.org/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.18.apk",
+  "https://gh-proxy.com/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.18.apk",
+  "https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.18.apk"
  ],
  "parts": [
   {
-   "name": "TXM-yingyin-v0.17.apk.part00",
+   "name": "TXM-yingyin-v0.18.apk.part00",
    "size": 2097152,
-   "sha256": "d6bedee8abfd7f31b53c2c539d122fdd80a1d77dba8d8fd991fc8517a1f2a66c"
+   "sha256": "2ef3e07592b62ee5a2c28da1f00272e1af9629e6e0897d8174501ba8e6ca6913"
   },
   {
-   "name": "TXM-yingyin-v0.17.apk.part01",
+   "name": "TXM-yingyin-v0.18.apk.part01",
    "size": 2097152,
    "sha256": "67e3e393c55a7bbfface1f6f5337c893a1a976a6a2c189158257249b7711962b"
   },
   {
-   "name": "TXM-yingyin-v0.17.apk.part02",
+   "name": "TXM-yingyin-v0.18.apk.part02",
    "size": 2097152,
    "sha256": "57c2aa83222e97c3f13b69f2853aa1a0263dbf255dd9d1f9b2f78441cf4ffc22"
   },
   {
-   "name": "TXM-yingyin-v0.17.apk.part03",
+   "name": "TXM-yingyin-v0.18.apk.part03",
    "size": 2097152,
-   "sha256": "58ec09a8521a485da18e723f90417dc54c1c1d55b48e878e35b2f391408e7699"
+   "sha256": "8d8d86014c8697ff48b008bda4e918a5819a212373ec391440a976d7524835d1"
   },
   {
-   "name": "TXM-yingyin-v0.17.apk.part04",
+   "name": "TXM-yingyin-v0.18.apk.part04",
    "size": 608803,
-   "sha256": "5374a3f3d6a8c65578cd6d2a0466d14e26243473147d4e9a8f3939ad7239cdab"
+   "sha256": "5df1536e417674b404886704110b1362d4cf1a655a7bf36366175925e3acd996"
   }
  ],
- "notes": "v0.17:歌词同步校准逐字跟上节奏换行更快;排行榜只留近3天周榜近7天最新热门同名合并老片不混榜;关于页文案更新删歌单链接导入旧文案"
+ "notes": "v0.18:有新版打开软件自动弹窗提醒,可立即更新也可稍后再说不强制;公告和更新弹窗排队不重叠"
 }
