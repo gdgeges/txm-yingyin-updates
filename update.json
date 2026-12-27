@@ -1,40 +1,40 @@
 {
- "versionCode": 14,
- "versionName": "0.14",
- "size": 8993315,
- "sha256": "d60473b192a40f4a2681d9169e6c193e45c9a56241dd7898df8c7e15055b8f00",
- "apkUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.14.apk",
+ "versionCode": 16,
+ "versionName": "0.16",
+ "size": 8997411,
+ "sha256": "979839c0afec95842800b9baa0b732027e12ce06dc0c36209b334a1f0d83b26f",
+ "apkUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.16.apk",
  "mirrors": [
-  "https://gh-proxy.org/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.14.apk",
-  "https://gh-proxy.com/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.14.apk",
-  "https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.14.apk"
+  "https://gh-proxy.org/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.16.apk",
+  "https://gh-proxy.com/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.16.apk",
+  "https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.16.apk"
  ],
  "parts": [
   {
-   "name": "TXM-yingyin-v0.14.apk.part00",
+   "name": "TXM-yingyin-v0.16.apk.part00",
    "size": 2097152,
-   "sha256": "41a9e6c113654dce46809e06ae6f4eb6231c7c83454be805ef87df1a6a97aaf3"
+   "sha256": "1b35fe61f4d6ed4d0fd9a7517f5ae43fab545a4da0d86f3554a5a59241f3b0c9"
   },
   {
-   "name": "TXM-yingyin-v0.14.apk.part01",
+   "name": "TXM-yingyin-v0.16.apk.part01",
    "size": 2097152,
    "sha256": "67e3e393c55a7bbfface1f6f5337c893a1a976a6a2c189158257249b7711962b"
   },
   {
-   "name": "TXM-yingyin-v0.14.apk.part02",
+   "name": "TXM-yingyin-v0.16.apk.part02",
    "size": 2097152,
    "sha256": "57c2aa83222e97c3f13b69f2853aa1a0263dbf255dd9d1f9b2f78441cf4ffc22"
   },
   {
-   "name": "TXM-yingyin-v0.14.apk.part03",
+   "name": "TXM-yingyin-v0.16.apk.part03",
    "size": 2097152,
-   "sha256": "400a741226b782833cc0d4c84b9864ccc4c2f28787d28b406a20160602560336"
+   "sha256": "da386f3a8c21ecded58a911b50c120a835ad8df979ef4b3b4a6d88d67fd3678b"
   },
   {
-   "name": "TXM-yingyin-v0.14.apk.part04",
-   "size": 604707,
-   "sha256": "857578351c2381a1a81eb419fe751a819697101774a9fbf6eda12c3e71420f32"
+   "name": "TXM-yingyin-v0.16.apk.part04",
+   "size": 608803,
+   "sha256": "2f118649b669a8f281f43aab3fd15c69f8637d297dca0350df66c3804af587e4"
   }
  ],
- "notes": "v0.14:点歌更快更稳好线优先错峰竞速+解析缓存+下一首预解析;播放模式键顺序单曲随机轮换;锁屏媒体卡修复"
+ "notes": "v0.16:歌曲长按下一首播放队列默认热歌榜;视频画质音乐音质可选只露真档位音质显示实际档;高潮白点跳高潮;心象舞台动画发光恢复长行单行;搜歌现查兜底严格匹配补借过口是心非原唱完整版"
 }
