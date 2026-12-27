@@ -1,40 +1,40 @@
 {
- "versionCode": 18,
- "versionName": "0.18",
- "size": 8997411,
- "sha256": "5de89bc3fe54fbc5d5e585da8d8b8cd870d76a20c1aa8378d8a315acb213d787",
- "apkUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.18.apk",
+ "versionCode": 19,
+ "versionName": "0.19",
+ "size": 9001507,
+ "sha256": "31d57c9356ea6b64afcf4adbf4290502b99c995e189cfb754e0bcf151f5d2181",
+ "apkUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.19.apk",
  "mirrors": [
-  "https://gh-proxy.org/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.18.apk",
-  "https://gh-proxy.com/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.18.apk",
-  "https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.18.apk"
+  "https://gh-proxy.org/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.19.apk",
+  "https://gh-proxy.com/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.19.apk",
+  "https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.19.apk"
  ],
  "parts": [
   {
-   "name": "TXM-yingyin-v0.18.apk.part00",
+   "name": "TXM-yingyin-v0.19.apk.part00",
    "size": 2097152,
-   "sha256": "2ef3e07592b62ee5a2c28da1f00272e1af9629e6e0897d8174501ba8e6ca6913"
+   "sha256": "ae4545199fa621590aacbb6274c6c93d65b66c87b3d2305599566e65d93e168c"
   },
   {
-   "name": "TXM-yingyin-v0.18.apk.part01",
+   "name": "TXM-yingyin-v0.19.apk.part01",
    "size": 2097152,
    "sha256": "67e3e393c55a7bbfface1f6f5337c893a1a976a6a2c189158257249b7711962b"
   },
   {
-   "name": "TXM-yingyin-v0.18.apk.part02",
+   "name": "TXM-yingyin-v0.19.apk.part02",
    "size": 2097152,
    "sha256": "57c2aa83222e97c3f13b69f2853aa1a0263dbf255dd9d1f9b2f78441cf4ffc22"
   },
   {
-   "name": "TXM-yingyin-v0.18.apk.part03",
+   "name": "TXM-yingyin-v0.19.apk.part03",
    "size": 2097152,
-   "sha256": "8d8d86014c8697ff48b008bda4e918a5819a212373ec391440a976d7524835d1"
+   "sha256": "8fc9c59ea67199794200b216e33435bd878b3c9a967ecd9e6ec6b247ebd83441"
   },
   {
-   "name": "TXM-yingyin-v0.18.apk.part04",
-   "size": 608803,
-   "sha256": "5df1536e417674b404886704110b1362d4cf1a655a7bf36366175925e3acd996"
+   "name": "TXM-yingyin-v0.19.apk.part04",
+   "size": 612899,
+   "sha256": "d474463df78915f0cda76e06eb1cd3e4ff7ad0902eed4d45f0774b4235201d38"
   }
  ],
- "notes": "v0.18:有新版打开软件自动弹窗提醒,可立即更新也可稍后再说不强制;公告和更新弹窗排队不重叠"
+ "notes": "v0.19:音乐榜预置缓存秒出自动重试不空白;海报卡和详情加豆瓣评分角标只显真分;锁屏通知栏去掉点不了的红心"
 }
