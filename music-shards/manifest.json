@@ -1,0 +1,228 @@
+{
+ "ver": "202612270935",
+ "total": 141689,
+ "hot_count": 20000,
+ "shards": {
+  "shard-a.json.gz": {
+   "count": 5340,
+   "size": 380975
+  },
+  "shard-b.json.gz": {
+   "count": 7746,
+   "size": 551780
+  },
+  "shard-c.json.gz": {
+   "count": 6375,
+   "size": 454652
+  },
+  "shard-d.json.gz": {
+   "count": 6264,
+   "size": 447355
+  },
+  "shard-e.json.gz": {
+   "count": 2010,
+   "size": 139593
+  },
+  "shard-f.json.gz": {
+   "count": 4748,
+   "size": 334929
+  },
+  "shard-g.json.gz": {
+   "count": 4257,
+   "size": 306315
+  },
+  "shard-h.json.gz": {
+   "count": 6293,
+   "size": 450404
+  },
+  "shard-i.json.gz": {
+   "count": 4198,
+   "size": 288712
+  },
+  "shard-j.json.gz": {
+   "count": 3164,
+   "size": 229971
+  },
+  "shard-k.json.gz": {
+   "count": 2015,
+   "size": 143276
+  },
+  "shard-l.json.gz": {
+   "count": 7031,
+   "size": 497816
+  },
+  "shard-m.json.gz": {
+   "count": 6631,
+   "size": 472966
+  },
+  "shard-n.json.gz": {
+   "count": 4472,
+   "size": 318515
+  },
+  "shard-o.json.gz": {
+   "count": 2139,
+   "size": 145961
+  },
+  "shard-p.json.gz": {
+   "count": 3566,
+   "size": 253700
+  },
+  "shard-q.json.gz": {
+   "count": 2111,
+   "size": 149287
+  },
+  "shard-r.json.gz": {
+   "count": 3909,
+   "size": 278752
+  },
+  "shard-s.json.gz": {
+   "count": 11841,
+   "size": 841092
+  },
+  "shard-t.json.gz": {
+   "count": 7663,
+   "size": 546378
+  },
+  "shard-u.json.gz": {
+   "count": 934,
+   "size": 64054
+  },
+  "shard-v.json.gz": {
+   "count": 720,
+   "size": 50090
+  },
+  "shard-w.json.gz": {
+   "count": 7701,
+   "size": 556552
+  },
+  "shard-x.json.gz": {
+   "count": 4047,
+   "size": 287286
+  },
+  "shard-y.json.gz": {
+   "count": 6227,
+   "size": 445877
+  },
+  "shard-z.json.gz": {
+   "count": 3755,
+   "size": 269285
+  },
+  "shard-0.json.gz": {
+   "count": 16532,
+   "size": 1178073
+  },
+  "artist-a.json.gz": {
+   "count": 6414,
+   "size": 397438
+  },
+  "artist-b.json.gz": {
+   "count": 6118,
+   "size": 383835
+  },
+  "artist-c.json.gz": {
+   "count": 8518,
+   "size": 543128
+  },
+  "artist-d.json.gz": {
+   "count": 7525,
+   "size": 471548
+  },
+  "artist-e.json.gz": {
+   "count": 2529,
+   "size": 148953
+  },
+  "artist-f.json.gz": {
+   "count": 3265,
+   "size": 195181
+  },
+  "artist-g.json.gz": {
+   "count": 4386,
+   "size": 272593
+  },
+  "artist-h.json.gz": {
+   "count": 6045,
+   "size": 382989
+  },
+  "artist-i.json.gz": {
+   "count": 1667,
+   "size": 90162
+  },
+  "artist-j.json.gz": {
+   "count": 6886,
+   "size": 437737
+  },
+  "artist-k.json.gz": {
+   "count": 4506,
+   "size": 275062
+  },
+  "artist-l.json.gz": {
+   "count": 10116,
+   "size": 650972
+  },
+  "artist-m.json.gz": {
+   "count": 8944,
+   "size": 572485
+  },
+  "artist-n.json.gz": {
+   "count": 3868,
+   "size": 243494
+  },
+  "artist-o.json.gz": {
+   "count": 1635,
+   "size": 88872
+  },
+  "artist-p.json.gz": {
+   "count": 3863,
+   "size": 236001
+  },
+  "artist-q.json.gz": {
+   "count": 1969,
+   "size": 117229
+  },
+  "artist-r.json.gz": {
+   "count": 3964,
+   "size": 231640
+  },
+  "artist-s.json.gz": {
+   "count": 10996,
+   "size": 724200
+  },
+  "artist-t.json.gz": {
+   "count": 7402,
+   "size": 456897
+  },
+  "artist-u.json.gz": {
+   "count": 536,
+   "size": 30200
+  },
+  "artist-v.json.gz": {
+   "count": 1555,
+   "size": 92107
+  },
+  "artist-w.json.gz": {
+   "count": 5328,
+   "size": 327511
+  },
+  "artist-x.json.gz": {
+   "count": 4629,
+   "size": 287168
+  },
+  "artist-y.json.gz": {
+   "count": 5240,
+   "size": 332180
+  },
+  "artist-z.json.gz": {
+   "count": 6144,
+   "size": 384701
+  },
+  "artist-0.json.gz": {
+   "count": 7641,
+   "size": 504924
+  }
+ },
+ "mirrors": [
+  "https://gh-proxy.org/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/music-shards/",
+  "https://gh-proxy.com/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/music-shards/",
+  "https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/music-shards/"
+ ]
+}
