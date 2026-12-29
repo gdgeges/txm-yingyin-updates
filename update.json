@@ -6,7 +6,6 @@
  "apkUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.87.apk",
  "mirrors": [
   "https://gh-proxy.org/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.87.apk",
-  "https://gh-proxy.com/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.87.apk",
   "https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.87.apk"
  ],
  "parts": [
