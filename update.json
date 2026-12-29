@@ -1,69 +1,69 @@
 {
- "versionCode": 99,
- "versionName": "0.99",
- "size": 21127531,
- "sha256": "267cdabf8ea5562e29f691ddd6c64c5f001c848cced5ab19290044057f0f21bb",
- "apkUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.99.apk",
+ "versionCode": 100,
+ "versionName": "1.00",
+ "size": 21159836,
+ "sha256": "13f9f99966449bfa4c6c50cbd9858a74cb1ecd24ba12bace8bf995b79daba0ef",
+ "apkUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v1.00.apk",
  "mirrors": [
-  "https://gh-proxy.org/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.99.apk",
-  "https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.99.apk"
+  "https://gh-proxy.org/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v1.00.apk",
+  "https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v1.00.apk"
  ],
  "parts": [
   {
-   "name": "TXM-yingyin-v0.99.apk.part00",
+   "name": "TXM-yingyin-v1.00.apk.part00",
    "size": 2097152,
-   "sha256": "02cf41001e9b5ab80d4514fda86ed43c75b98e38ca2b460a6182b43c8b6bf605"
+   "sha256": "1afdd56f2d7de422fabcec5ca1f929f3c331641aaf1e5a99ecffd8ad00049534"
   },
   {
-   "name": "TXM-yingyin-v0.99.apk.part01",
+   "name": "TXM-yingyin-v1.00.apk.part01",
    "size": 2097152,
-   "sha256": "8183f02f4e617b9142f554ecdb92f7bd03acaaaaf4ae5ad813598302cbf4fef5"
+   "sha256": "98c8e4e0e7bb202df8ecafd0d45c58ae3c20651ba8f1cf91417436c46da69665"
   },
   {
-   "name": "TXM-yingyin-v0.99.apk.part02",
+   "name": "TXM-yingyin-v1.00.apk.part02",
    "size": 2097152,
-   "sha256": "c064fd1f4d2fd2ece34bad4dbaba6f5fe67a9843879b62ec57ba762fa5b65453"
+   "sha256": "3ce8e34907aae7ff334e7b068f746307544d97f7ce475f36f679f4a26897515f"
   },
   {
-   "name": "TXM-yingyin-v0.99.apk.part03",
+   "name": "TXM-yingyin-v1.00.apk.part03",
    "size": 2097152,
-   "sha256": "d87d5418b4eb477f92f3b4fede2791ae1820c31f56f17cc859d5a5f94ebd3eda"
+   "sha256": "6388f8bc2a1924a39f2961bd3373941d2dfb9f22e28807ad94e9540b92dbd3db"
   },
   {
-   "name": "TXM-yingyin-v0.99.apk.part04",
+   "name": "TXM-yingyin-v1.00.apk.part04",
    "size": 2097152,
-   "sha256": "f8da720d0d7adb375deec45105f165763df74cfea47d808b1fad98186d96f967"
+   "sha256": "de3461c586fcde321e47d6a17fe713cea17eff63e837e18800d0d68a0cd34cff"
   },
   {
-   "name": "TXM-yingyin-v0.99.apk.part05",
+   "name": "TXM-yingyin-v1.00.apk.part05",
    "size": 2097152,
-   "sha256": "b417c914923351ea649c929e09e2af2cbd40fd7790e27c1e37815a73222de87a"
+   "sha256": "c0cf3999d859a991005c9a786f9d6949c1405cdf87f9f60aad93cd957e86647a"
   },
   {
-   "name": "TXM-yingyin-v0.99.apk.part06",
+   "name": "TXM-yingyin-v1.00.apk.part06",
    "size": 2097152,
-   "sha256": "bed3405d6dfda734503143ab9660aa484bf6fe7d9ab80bfec0c9375e029dd402"
+   "sha256": "f3193a7648c3ee60c151a9bb4e7c8b6bb51b73456eafa6bd2ba468178919a759"
   },
   {
-   "name": "TXM-yingyin-v0.99.apk.part07",
+   "name": "TXM-yingyin-v1.00.apk.part07",
    "size": 2097152,
-   "sha256": "edaf2467ff2337d57652a1ba2c316dee1274e7083cc41d1402d4147e3af317bd"
+   "sha256": "eeaf81814283182545afb785cf66aa58c2cacc297963a912d0900449f433c69c"
   },
   {
-   "name": "TXM-yingyin-v0.99.apk.part08",
+   "name": "TXM-yingyin-v1.00.apk.part08",
    "size": 2097152,
-   "sha256": "be78b0f7ae397eba3c5c59fb8fcb940d3a3ab3b3fde8ca855b14ccdb59082485"
+   "sha256": "3f1d4a08e54c6ba3e2d3780f2a4e72e44d07df322374038784cf6c0883e99e17"
   },
   {
-   "name": "TXM-yingyin-v0.99.apk.part09",
+   "name": "TXM-yingyin-v1.00.apk.part09",
    "size": 2097152,
-   "sha256": "de1442d8a43783bc38a213ae7d246e63435a9418f4e89f8f00b7b350e4684194"
+   "sha256": "bcf2c527d0661f0508cc9b9aee27a0a4ddee344a14937dfabe92f906b729f461"
   },
   {
-   "name": "TXM-yingyin-v0.99.apk.part10",
-   "size": 156011,
-   "sha256": "a8aa690af9e20b66c97500b945283f320225f3baa768cff19dfbdacbe05205ce"
+   "name": "TXM-yingyin-v1.00.apk.part10",
+   "size": 188316,
+   "sha256": "bd46e15563f7ce93dad11ea4bcb648b41487b814fee51d310cb1b464da96c904"
   }
  ],
- "notes": "v0.99 回到干净版：v0.87内容（全屏歌词舞台、酷狗歌单导入修复），去掉3D与测试档"
+ "notes": "v1.00 歌词样式精简、分享卡跟随样式、下拉刷新水滴、歌词严格匹配、豆瓣评分进库、100类壁纸库、返回不自动小窗"
 }
