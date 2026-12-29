@@ -1,65 +1,70 @@
 {
- "versionCode": 70,
- "versionName": "0.70",
- "size": 20753010,
- "sha256": "bd56f7f367be4b1082b5d202e76c5f3d273c34266647d3348d448fa9df4856af",
- "apkUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.70.apk",
+ "versionCode": 87,
+ "versionName": "0.87",
+ "size": 21127531,
+ "sha256": "078482f0eb07117dc071f9a9b229605bfc58f33c1a5935fca61dfdebaf405c1d",
+ "apkUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.87.apk",
  "mirrors": [
-  "https://gh-proxy.org/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.70.apk",
-  "https://gh-proxy.com/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.70.apk",
-  "https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.70.apk"
+  "https://gh-proxy.org/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.87.apk",
+  "https://gh-proxy.com/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.87.apk",
+  "https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v0.87.apk"
  ],
  "parts": [
   {
-   "name": "TXM-yingyin-v0.70.apk.part00",
+   "name": "TXM-yingyin-v0.87.apk.part00",
    "size": 2097152,
-   "sha256": "5151b5892fe980a2cd4f628e4813a2eb254ab8b39df6642937249a97fbf6b436"
+   "sha256": "8216c8a2607c11d1a55205b088682cd36d95026bd40b5da62fd85edaa1ac5b29"
   },
   {
-   "name": "TXM-yingyin-v0.70.apk.part01",
+   "name": "TXM-yingyin-v0.87.apk.part01",
    "size": 2097152,
-   "sha256": "de16278a7df251174db5400a753b71ec64c13072b2b3b91b76b247ad7feb989d"
+   "sha256": "12c8624d82fdb68af91a47d376c31caf7e2168c43119315a7dadfa87bf1f79f9"
   },
   {
-   "name": "TXM-yingyin-v0.70.apk.part02",
+   "name": "TXM-yingyin-v0.87.apk.part02",
    "size": 2097152,
-   "sha256": "1810d26aa848349117e9f105d6517d658bf20e276b3c2434161f3eff8d678444"
+   "sha256": "ea572c8d1ad2a0ffac227da2d02ccb1833ca2aed994d1d8f377f6a387858b721"
   },
   {
-   "name": "TXM-yingyin-v0.70.apk.part03",
+   "name": "TXM-yingyin-v0.87.apk.part03",
    "size": 2097152,
-   "sha256": "005b9bb78688f356300096844140aabfcf19eceb96af425b7ae2a13c97f57ba7"
+   "sha256": "15aba6616728b081a7df5bf3bd4d474d9efba7e42021d4735428ddee00e5e948"
   },
   {
-   "name": "TXM-yingyin-v0.70.apk.part04",
+   "name": "TXM-yingyin-v0.87.apk.part04",
    "size": 2097152,
-   "sha256": "6923dc3017d6ec31c0c375143cdc9f6983081c8479fbdc1b59670d67914c817b"
+   "sha256": "e54484e6daf222a8b3007a18291c58fbf6aef5a76ff40f7d84bacae9d48dc8d9"
   },
   {
-   "name": "TXM-yingyin-v0.70.apk.part05",
+   "name": "TXM-yingyin-v0.87.apk.part05",
    "size": 2097152,
-   "sha256": "ab8beb41fef164ccc6a9b4afe19dbe9d5db4e448090819db029bed4bd696865b"
+   "sha256": "00739e55a50fdfd19d2ea96612ee4ec35f01ed514801195464c9a84aa33a7db6"
   },
   {
-   "name": "TXM-yingyin-v0.70.apk.part06",
+   "name": "TXM-yingyin-v0.87.apk.part06",
    "size": 2097152,
-   "sha256": "f7496312cb600c8300aa91c4f2ba64287e240278a8bcfcb8974b6061d68608ed"
+   "sha256": "49e9c545ff10c424d73f075914b4981351b5d3c85f883b36d01ca4024b3e59da"
   },
   {
-   "name": "TXM-yingyin-v0.70.apk.part07",
+   "name": "TXM-yingyin-v0.87.apk.part07",
    "size": 2097152,
-   "sha256": "2a41516f7b75d6bbb3ed7af5f284be1afdbf91c454ff8b45563876a586dddba2"
+   "sha256": "2584dcb7351403e3c6be4eb5efbe3340b80d47af39f057f8bd94182d10b501f7"
   },
   {
-   "name": "TXM-yingyin-v0.70.apk.part08",
+   "name": "TXM-yingyin-v0.87.apk.part08",
    "size": 2097152,
-   "sha256": "9f27e370fa681378944c97358472193cfb483bd40d0f9f30163dbf994ef03d20"
+   "sha256": "a1f1f9c41f2458144427110e6f629365fff9bf1380456745138915fb41b9d859"
   },
   {
-   "name": "TXM-yingyin-v0.70.apk.part09",
-   "size": 1878642,
-   "sha256": "ddeb0a1e95300e8ab41085b144505f62951e5657d4db73f12779f277f2b574c2"
+   "name": "TXM-yingyin-v0.87.apk.part09",
+   "size": 2097152,
+   "sha256": "6c601791c2fa94a1bd84cc1b244b6fc855d62e2785df5ca4ff3f73129718d29c"
+  },
+  {
+   "name": "TXM-yingyin-v0.87.apk.part10",
+   "size": 156011,
+   "sha256": "a08fa884c5be2b1851fa52887f03d3b7083c3c7d552f17f0e35338979d1f8873"
   }
  ],
- "notes": "v0.70:竖屏水墨毛笔歌词居中铺满舞台不再挤左边;酷狗用户歌单(gcid)全量分页导入数量对上总数才算成功,精选集/酷我取消页数上限拉满"
+ "notes": "v0.87:歌词舞台全屏铺满控件浮层,电影动态歌词定版,UI组件与顶栏六种,酷狗歌单导入修复,书架残留删除"
 }
