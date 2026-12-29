@@ -1,69 +1,69 @@
 {
- "versionCode": 100,
- "versionName": "1.00",
+ "versionCode": 101,
+ "versionName": "1.01",
  "size": 21159836,
- "sha256": "13f9f99966449bfa4c6c50cbd9858a74cb1ecd24ba12bace8bf995b79daba0ef",
- "apkUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v1.00.apk",
+ "sha256": "4e315e4186fcc88e750196ebae1123dd1ba26938b2b7df6dac35d7873795021f",
+ "apkUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v1.01.apk",
  "mirrors": [
-  "https://gh-proxy.org/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v1.00.apk",
-  "https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v1.00.apk"
+  "https://gh-proxy.org/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v1.01.apk",
+  "https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v1.01.apk"
  ],
  "parts": [
   {
-   "name": "TXM-yingyin-v1.00.apk.part00",
+   "name": "TXM-yingyin-v1.01.apk.part00",
    "size": 2097152,
-   "sha256": "1afdd56f2d7de422fabcec5ca1f929f3c331641aaf1e5a99ecffd8ad00049534"
+   "sha256": "c92ddf961047869965955e04e54de7f00f355ae4d22c3c00710b8202f7e26868"
   },
   {
-   "name": "TXM-yingyin-v1.00.apk.part01",
+   "name": "TXM-yingyin-v1.01.apk.part01",
    "size": 2097152,
-   "sha256": "98c8e4e0e7bb202df8ecafd0d45c58ae3c20651ba8f1cf91417436c46da69665"
+   "sha256": "c1cc1f9cbf7aa65070e7c538086c9ff09c3e4524bda0958ae422331fb8a4f891"
   },
   {
-   "name": "TXM-yingyin-v1.00.apk.part02",
+   "name": "TXM-yingyin-v1.01.apk.part02",
    "size": 2097152,
-   "sha256": "3ce8e34907aae7ff334e7b068f746307544d97f7ce475f36f679f4a26897515f"
+   "sha256": "e91b1461cbf9b17244d1caa46f33cdd207067ea6e09f4137c182ebe3b58f12c0"
   },
   {
-   "name": "TXM-yingyin-v1.00.apk.part03",
+   "name": "TXM-yingyin-v1.01.apk.part03",
    "size": 2097152,
-   "sha256": "6388f8bc2a1924a39f2961bd3373941d2dfb9f22e28807ad94e9540b92dbd3db"
+   "sha256": "5aa616d297e3a06200309d0a9b7f2cfbaf35fbad2fea5236578635a501a25338"
   },
   {
-   "name": "TXM-yingyin-v1.00.apk.part04",
+   "name": "TXM-yingyin-v1.01.apk.part04",
    "size": 2097152,
-   "sha256": "de3461c586fcde321e47d6a17fe713cea17eff63e837e18800d0d68a0cd34cff"
+   "sha256": "ed4a9f1b4913e70e1eda11bd5920b8d3b0884c167a320468e7d04e92a153b7cf"
   },
   {
-   "name": "TXM-yingyin-v1.00.apk.part05",
+   "name": "TXM-yingyin-v1.01.apk.part05",
    "size": 2097152,
-   "sha256": "c0cf3999d859a991005c9a786f9d6949c1405cdf87f9f60aad93cd957e86647a"
+   "sha256": "fcff1f21c15092acd0302504ca959cbad245ce2a743fa22a3a0f92d965e605c7"
   },
   {
-   "name": "TXM-yingyin-v1.00.apk.part06",
+   "name": "TXM-yingyin-v1.01.apk.part06",
    "size": 2097152,
-   "sha256": "f3193a7648c3ee60c151a9bb4e7c8b6bb51b73456eafa6bd2ba468178919a759"
+   "sha256": "8622f40467fc22e7dd4a2e22391aa7b25ab6a8929b3fe2e82cb63b32e4c16aa8"
   },
   {
-   "name": "TXM-yingyin-v1.00.apk.part07",
+   "name": "TXM-yingyin-v1.01.apk.part07",
    "size": 2097152,
-   "sha256": "eeaf81814283182545afb785cf66aa58c2cacc297963a912d0900449f433c69c"
+   "sha256": "ea9f1fc13261cf91c9e403ab6138ab8ea51fad73e9de0acc2e4effcceb30bc79"
   },
   {
-   "name": "TXM-yingyin-v1.00.apk.part08",
+   "name": "TXM-yingyin-v1.01.apk.part08",
    "size": 2097152,
-   "sha256": "3f1d4a08e54c6ba3e2d3780f2a4e72e44d07df322374038784cf6c0883e99e17"
+   "sha256": "aebbf3b86c20428235abb51ce8379362fc4424013d4105e11cfa94b38364fc22"
   },
   {
-   "name": "TXM-yingyin-v1.00.apk.part09",
+   "name": "TXM-yingyin-v1.01.apk.part09",
    "size": 2097152,
-   "sha256": "bcf2c527d0661f0508cc9b9aee27a0a4ddee344a14937dfabe92f906b729f461"
+   "sha256": "1da5c68bf9e74a7940454cfca76a710933b125aab8f705b0d0d6ccfb0a6cb176"
   },
   {
-   "name": "TXM-yingyin-v1.00.apk.part10",
+   "name": "TXM-yingyin-v1.01.apk.part10",
    "size": 188316,
-   "sha256": "bd46e15563f7ce93dad11ea4bcb648b41487b814fee51d310cb1b464da96c904"
+   "sha256": "bb6f7bf64f82575f0ded3abe59edd4697b365985b6363d270ea22a3a79a174b8"
   }
  ],
- "notes": "v1.00 歌词样式精简、分享卡跟随样式、下拉刷新水滴、歌词严格匹配、豆瓣评分进库、100类壁纸库、返回不自动小窗"
+ "notes": "v1.01 歌词匹配修复(候选打分不硬拒、旧缓存恢复),通知栏进度只留一条"
 }
