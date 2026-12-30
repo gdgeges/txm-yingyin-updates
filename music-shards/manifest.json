@@ -1,223 +1,223 @@
 {
- "ver": "202612301055",
- "total": 143403,
- "hot_count": 32050,
+ "ver": "202612301212",
+ "total": 141425,
+ "hot_count": 31897,
  "shards": {
   "shard-a.json.gz": {
-   "count": 5491,
-   "size": 389681
+   "count": 5428,
+   "size": 384406
   },
   "shard-b.json.gz": {
-   "count": 7854,
-   "size": 557298
+   "count": 7775,
+   "size": 550633
   },
   "shard-c.json.gz": {
-   "count": 6493,
-   "size": 462081
+   "count": 6379,
+   "size": 455066
   },
   "shard-d.json.gz": {
-   "count": 6379,
-   "size": 453728
+   "count": 6299,
+   "size": 447903
   },
   "shard-e.json.gz": {
-   "count": 2023,
-   "size": 141185
+   "count": 1998,
+   "size": 139437
   },
   "shard-f.json.gz": {
-   "count": 4810,
-   "size": 338098
+   "count": 4704,
+   "size": 330601
   },
   "shard-g.json.gz": {
-   "count": 4317,
-   "size": 309455
+   "count": 4276,
+   "size": 306480
   },
   "shard-h.json.gz": {
-   "count": 6358,
-   "size": 454348
+   "count": 6296,
+   "size": 449358
   },
   "shard-i.json.gz": {
-   "count": 4255,
-   "size": 291993
+   "count": 4205,
+   "size": 288215
   },
   "shard-j.json.gz": {
-   "count": 3148,
-   "size": 228482
+   "count": 3130,
+   "size": 226996
   },
   "shard-k.json.gz": {
-   "count": 2023,
-   "size": 144513
+   "count": 1975,
+   "size": 141338
   },
   "shard-l.json.gz": {
-   "count": 7176,
-   "size": 507423
+   "count": 7087,
+   "size": 500676
   },
   "shard-m.json.gz": {
-   "count": 6634,
-   "size": 471072
+   "count": 6554,
+   "size": 464990
   },
   "shard-n.json.gz": {
-   "count": 4545,
-   "size": 322886
+   "count": 4500,
+   "size": 319538
   },
   "shard-o.json.gz": {
-   "count": 2207,
-   "size": 150636
+   "count": 2184,
+   "size": 149012
   },
   "shard-p.json.gz": {
-   "count": 3647,
-   "size": 257865
+   "count": 3600,
+   "size": 254231
   },
   "shard-q.json.gz": {
-   "count": 2089,
-   "size": 146979
+   "count": 2057,
+   "size": 144947
   },
   "shard-r.json.gz": {
-   "count": 4035,
-   "size": 286279
+   "count": 3970,
+   "size": 281597
   },
   "shard-s.json.gz": {
-   "count": 12019,
-   "size": 853104
+   "count": 11860,
+   "size": 842022
   },
   "shard-t.json.gz": {
-   "count": 7875,
-   "size": 559709
+   "count": 7805,
+   "size": 553782
   },
   "shard-u.json.gz": {
-   "count": 976,
-   "size": 66675
+   "count": 969,
+   "size": 66168
   },
   "shard-v.json.gz": {
-   "count": 721,
-   "size": 50163
+   "count": 718,
+   "size": 49923
   },
   "shard-w.json.gz": {
-   "count": 7830,
-   "size": 564664
+   "count": 7749,
+   "size": 557931
   },
   "shard-x.json.gz": {
-   "count": 3962,
-   "size": 281373
+   "count": 3933,
+   "size": 279242
   },
   "shard-y.json.gz": {
-   "count": 6288,
-   "size": 448105
+   "count": 6220,
+   "size": 442056
   },
   "shard-z.json.gz": {
-   "count": 3679,
-   "size": 262721
+   "count": 3642,
+   "size": 259687
   },
   "shard-0.json.gz": {
-   "count": 16569,
-   "size": 1184441
+   "count": 16112,
+   "size": 1154493
   },
   "artist-a.json.gz": {
-   "count": 6703,
-   "size": 419714
+   "count": 6629,
+   "size": 413915
   },
   "artist-b.json.gz": {
-   "count": 6235,
-   "size": 396522
+   "count": 6158,
+   "size": 390816
   },
   "artist-c.json.gz": {
-   "count": 8672,
-   "size": 556588
+   "count": 8622,
+   "size": 552517
   },
   "artist-d.json.gz": {
-   "count": 7455,
-   "size": 471515
+   "count": 7367,
+   "size": 466226
   },
   "artist-e.json.gz": {
-   "count": 2550,
-   "size": 152742
+   "count": 2492,
+   "size": 148589
   },
   "artist-f.json.gz": {
-   "count": 3409,
-   "size": 205448
+   "count": 3375,
+   "size": 203254
   },
   "artist-g.json.gz": {
-   "count": 4424,
-   "size": 277328
+   "count": 4375,
+   "size": 274183
   },
   "artist-h.json.gz": {
-   "count": 6090,
-   "size": 387413
+   "count": 5964,
+   "size": 379113
   },
   "artist-i.json.gz": {
-   "count": 1758,
-   "size": 96571
+   "count": 1729,
+   "size": 94830
   },
   "artist-j.json.gz": {
-   "count": 7200,
-   "size": 461198
+   "count": 7103,
+   "size": 454827
   },
   "artist-k.json.gz": {
-   "count": 4546,
-   "size": 281859
+   "count": 4503,
+   "size": 278157
   },
   "artist-l.json.gz": {
-   "count": 10373,
-   "size": 670149
+   "count": 10221,
+   "size": 660386
   },
   "artist-m.json.gz": {
-   "count": 9057,
-   "size": 583018
+   "count": 8939,
+   "size": 573834
   },
   "artist-n.json.gz": {
-   "count": 3810,
-   "size": 240197
+   "count": 3736,
+   "size": 234940
   },
   "artist-o.json.gz": {
-   "count": 1718,
-   "size": 95905
+   "count": 1715,
+   "size": 95562
   },
   "artist-p.json.gz": {
-   "count": 3902,
-   "size": 241105
+   "count": 3845,
+   "size": 236922
   },
   "artist-q.json.gz": {
-   "count": 1887,
-   "size": 113956
+   "count": 1844,
+   "size": 112225
   },
   "artist-r.json.gz": {
-   "count": 4114,
-   "size": 243881
+   "count": 4058,
+   "size": 239819
   },
   "artist-s.json.gz": {
-   "count": 10911,
-   "size": 724295
+   "count": 10708,
+   "size": 709993
   },
   "artist-t.json.gz": {
-   "count": 7485,
-   "size": 468097
+   "count": 7401,
+   "size": 461727
   },
   "artist-u.json.gz": {
-   "count": 537,
-   "size": 31209
+   "count": 536,
+   "size": 31145
   },
   "artist-v.json.gz": {
-   "count": 1569,
-   "size": 94072
+   "count": 1541,
+   "size": 92344
   },
   "artist-w.json.gz": {
-   "count": 5466,
-   "size": 337795
+   "count": 5423,
+   "size": 334702
   },
   "artist-x.json.gz": {
-   "count": 4504,
-   "size": 280425
+   "count": 4412,
+   "size": 274003
   },
   "artist-y.json.gz": {
-   "count": 5257,
-   "size": 334648
+   "count": 5204,
+   "size": 330744
   },
   "artist-z.json.gz": {
-   "count": 6196,
-   "size": 388452
+   "count": 6105,
+   "size": 382258
   },
   "artist-0.json.gz": {
-   "count": 7575,
-   "size": 504016
+   "count": 7420,
+   "size": 495551
   }
  },
  "mirrors": [
