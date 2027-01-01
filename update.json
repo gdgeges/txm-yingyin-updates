@@ -1,69 +1,69 @@
 {
- "versionCode": 105,
- "versionName": "1.05",
+ "versionCode": 106,
+ "versionName": "1.06",
  "size": 21163932,
- "sha256": "73c5ffac78302c8c2c05eb38888adcbd935a6cfcb4ed5a83e2188167b64934c3",
- "apkUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v1.05.apk",
+ "sha256": "703516cfe38f1c7d09794deb8f3dc45f0354f8d978589df0294cb465e9ea853d",
+ "apkUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v1.06.apk",
  "mirrors": [
-  "https://gh-proxy.org/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v1.05.apk",
-  "https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v1.05.apk"
+  "https://gh-proxy.org/https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v1.06.apk",
+  "https://raw.githubusercontent.com/gdgeges/txm-yingyin-updates/main/TXM-yingyin-v1.06.apk"
  ],
  "parts": [
   {
-   "name": "TXM-yingyin-v1.05.apk.part00",
+   "name": "TXM-yingyin-v1.06.apk.part00",
    "size": 2097152,
-   "sha256": "c2a55a698a67446e544153cabbaac4fa7710bb3fb788a6edabf5efe665d658a0"
+   "sha256": "062c6d026a4740ad5a8a38eb70d01c0936719c6352e0133d37c8fe5c578a8e51"
   },
   {
-   "name": "TXM-yingyin-v1.05.apk.part01",
+   "name": "TXM-yingyin-v1.06.apk.part01",
    "size": 2097152,
    "sha256": "98c8e4e0e7bb202df8ecafd0d45c58ae3c20651ba8f1cf91417436c46da69665"
   },
   {
-   "name": "TXM-yingyin-v1.05.apk.part02",
+   "name": "TXM-yingyin-v1.06.apk.part02",
    "size": 2097152,
    "sha256": "3ce8e34907aae7ff334e7b068f746307544d97f7ce475f36f679f4a26897515f"
   },
   {
-   "name": "TXM-yingyin-v1.05.apk.part03",
+   "name": "TXM-yingyin-v1.06.apk.part03",
    "size": 2097152,
    "sha256": "6388f8bc2a1924a39f2961bd3373941d2dfb9f22e28807ad94e9540b92dbd3db"
   },
   {
-   "name": "TXM-yingyin-v1.05.apk.part04",
+   "name": "TXM-yingyin-v1.06.apk.part04",
    "size": 2097152,
    "sha256": "de3461c586fcde321e47d6a17fe713cea17eff63e837e18800d0d68a0cd34cff"
   },
   {
-   "name": "TXM-yingyin-v1.05.apk.part05",
+   "name": "TXM-yingyin-v1.06.apk.part05",
    "size": 2097152,
-   "sha256": "c2841ba3ec538871ad802f8a83bf29a746e44754faa89f5b03794340fdf2df63"
+   "sha256": "4e977440596fe1a00905ffe0995b1fb6057471c20042509fe9aaf66765497f2a"
   },
   {
-   "name": "TXM-yingyin-v1.05.apk.part06",
+   "name": "TXM-yingyin-v1.06.apk.part06",
    "size": 2097152,
-   "sha256": "78208def56ff372ee08262edf06080b7ab1343ca6c5602e93b68f1b27d9d9e86"
+   "sha256": "57899a7224351d22283be2d8b9d3300778ace74d9b8ddaaa8ce6addf4fbc26a6"
   },
   {
-   "name": "TXM-yingyin-v1.05.apk.part07",
+   "name": "TXM-yingyin-v1.06.apk.part07",
    "size": 2097152,
-   "sha256": "7d184ff3d70add33bc38da62315727e5ec183bf6ea1c7653bf0ee7e160720073"
+   "sha256": "8a53a0573b34c72df983de48c175f3232bdf658ed2cd54d1740992b393feba45"
   },
   {
-   "name": "TXM-yingyin-v1.05.apk.part08",
+   "name": "TXM-yingyin-v1.06.apk.part08",
    "size": 2097152,
-   "sha256": "9a252efff31025aeb066250b34995209a11952353a8b0603124fbbc42f987e85"
+   "sha256": "b14f452b4987b9c6db59561be7649c393ff18f0b9b8f2648e94076773d60791b"
   },
   {
-   "name": "TXM-yingyin-v1.05.apk.part09",
+   "name": "TXM-yingyin-v1.06.apk.part09",
    "size": 2097152,
-   "sha256": "7c036fc48237dafd0bbe0684906a33e0abe81b2134f24d065266ddc5b9333048"
+   "sha256": "678853af6a42725fa40ec47829da98472e0de96db516229b6d6cd5746fb542e3"
   },
   {
-   "name": "TXM-yingyin-v1.05.apk.part10",
+   "name": "TXM-yingyin-v1.06.apk.part10",
    "size": 192412,
-   "sha256": "afce4808fbad94ea021e6f32597bc70b2acddce18070f359d7f4b3497e12f1b8"
+   "sha256": "35d6ee5c35a88d247a4b07053360c1f1578e8b4ad2fc88065cbbaf05efaae8eb"
   }
  ],
- "notes": "v1.05 豆瓣评分显示补齐,水滴下拉刷新重做"
+ "notes": "v1.06 歌词同步修复,壁纸横竖一致,长播稳定性"
 }
